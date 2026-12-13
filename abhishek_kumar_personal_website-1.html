@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website and portfolio of Abhishek Kumar.">
+  <title>Abhishek Kumar | Personal Website</title>
+  <style>
+    :root { --navy:#14243a; --blue:#2864dc; --ink:#182230; --muted:#64748b; --paper:#f5f7fb; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial, Helvetica, sans-serif; color:var(--ink); background:var(--paper); line-height:1.6; }
+    header { background:linear-gradient(135deg,#14243a,#254c7d); color:white; padding:22px max(6vw,22px) 76px; }
+    nav { max-width:1050px; margin:auto; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+    .brand { font-weight:800; letter-spacing:.3px; font-size:1.1rem; }
+    nav a { color:#e8efff; text-decoration:none; margin-left:18px; font-size:.94rem; }
+    nav a:hover { text-decoration:underline; }
+    .hero { max-width:1050px; margin:76px auto 0; display:grid; grid-template-columns:1.5fr .8fr; gap:40px; align-items:center; }
+    .eyebrow { color:#b9d0ff; font-weight:700; text-transform:uppercase; letter-spacing:2px; font-size:.78rem; }
+    h1 { font-size:clamp(2.5rem,6vw,4.5rem); line-height:1.05; margin:14px 0; }
+    .hero p { color:#e0e9f8; max-width:620px; font-size:1.1rem; }
+    .button { display:inline-block; background:white; color:#17345d; padding:11px 18px; border-radius:9px; text-decoration:none; font-weight:700; margin-top:12px; }
+    .monogram { width:210px; height:210px; border:1px solid #7892b5; border-radius:28px; display:grid; place-items:center; margin:auto; background:#ffffff12; font-size:4rem; font-weight:800; color:white; box-shadow:0 18px 50px #0002; }
+    main { max-width:1050px; margin:-28px auto 0; padding:0 22px 60px; }
+    section { background:white; padding:30px; border-radius:18px; margin:22px 0; box-shadow:0 8px 28px #152b4810; }
+    h2 { margin:0 0 14px; font-size:1.55rem; color:var(--navy); }
+    .muted { color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .card { background:#f5f8ff; border:1px solid #e5ecf8; border-radius:13px; padding:18px; }
+    .card h3 { margin:0 0 7px; font-size:1.05rem; color:#203c65; }
+    .tags { display:flex; flex-wrap:wrap; gap:9px; }
+    .tag { background:#edf3ff; color:#244d91; padding:7px 12px; border-radius:999px; font-size:.9rem; }
+    footer { text-align:center; color:var(--muted); padding:25px; font-size:.9rem; }
+    @media (max-width:700px) {
+      .hero { grid-template-columns:1fr; margin-top:52px; }
+      .monogram { width:145px; height:145px; font-size:3rem; grid-row:1; }
+      .cards { grid-template-columns:1fr; }
+      nav a { margin:0 12px 0 0; }
+      section { padding:23px; }
+    }
+  </style>
+</head>
+<body>
+  <header id="home">
+    <nav>
+      <div class="brand">ABHISHEK KUMAR</div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Personal Website</div>
+        <h1>Hello, I'm<br>Abhishek Kumar.</h1>
+        <p>Mechanical Engineering diploma graduate with an interest in technology, data, and continuous learning.</p>
+        <a class="button" href="#about">Explore my website</a>
+      </div>
+      <div class="monogram" aria-label="AK initials">AK</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Welcome to my personal website. I'm Abhishek Kumar. I have completed a diploma in Mechanical Engineering and enjoy developing practical skills, exploring new technologies, and learning through projects.</p>
+      <p class="muted">This website is a simple introduction to my background, interests, and learning journey.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>Diploma in Mechanical Engineering</h3>
+        <p class="muted">Government Polytechnic, Etawah · BTEUP</p>
+        <p>Completed</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills & Learning</h2>
+      <p class="muted">Currently building knowledge and practical experience in:</p>
+      <div class="tags">
+        <span class="tag">Microsoft Excel</span>
+        <span class="tag">Python</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Power BI</span>
+        <span class="tag">Mechanical Engineering</span>
+        <span class="tag">Data Analysis</span>
+      </div>
+    </section>
+
+    <section id="interests">
+      <h2>Interests</h2>
+      <div class="cards">
+        <div class="card"><h3>Engineering</h3><p class="muted">Mechanical systems and practical problem-solving.</p></div>
+        <div class="card"><h3>Technology</h3><p class="muted">Learning programming and digital tools.</p></div>
+        <div class="card"><h3>Data</h3><p class="muted">Exploring Excel, SQL, and data visualization.</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to connect or discuss a project?</p>
+      <p class="muted">Add your preferred email address and professional profile links here before publishing.</p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Abhishek Kumar · Personal Website</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
